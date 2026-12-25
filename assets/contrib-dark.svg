@@ -57,7 +57,7 @@ fill-opacity: 0.5;
 <tspan x="585.4" y="236"><tspan class="cc">. </tspan><tspan class="key">Private.Contribs</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">2</tspan></tspan>
 <tspan x="585.4" y="256"><tspan class="cc">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">6,403</tspan></tspan>
 <tspan x="585.4" y="276"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">100</tspan></tspan>
-<tspan x="585.4" y="296"><tspan class="cc">. </tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">504</tspan></tspan>
+<tspan x="585.4" y="296"><tspan class="cc">. </tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">521</tspan></tspan>
 </text>
 <text class="t" fill="#c9d1d9">
 <tspan x="34" y="536"><tspan class="title">Languages</tspan> <tspan class="cc">———————————————————————</tspan></tspan>
@@ -69,13 +69,13 @@ fill-opacity: 0.5;
 </text>
 <rect x="157.20000000000002" y="545" width="170" height="8" rx="2" fill="#21262d"/>
 <rect x="157.20000000000002" y="545" width="69.6" height="8" rx="2" fill="#3382ed"/>
-<text x="339.20000000000005" y="554" class="t value"> 41.0%</text>
+<text x="339.20000000000005" y="554" class="t value"> 40.9%</text>
 <rect x="157.20000000000002" y="565" width="170" height="8" rx="2" fill="#21262d"/>
 <rect x="157.20000000000002" y="565" width="60.0" height="8" rx="2" fill="#3382ed"/>
 <text x="339.20000000000005" y="574" class="t value"> 35.3%</text>
 <rect x="157.20000000000002" y="585" width="170" height="8" rx="2" fill="#21262d"/>
 <rect x="157.20000000000002" y="585" width="19.3" height="8" rx="2" fill="#3382ed"/>
-<text x="339.20000000000005" y="594" class="t value"> 11.3%</text>
+<text x="339.20000000000005" y="594" class="t value"> 11.4%</text>
 <rect x="157.20000000000002" y="605" width="170" height="8" rx="2" fill="#21262d"/>
 <rect x="157.20000000000002" y="605" width="15.8" height="8" rx="2" fill="#3382ed"/>
 <text x="339.20000000000005" y="614" class="t value">  9.3%</text>
